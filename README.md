@@ -19,7 +19,11 @@ Plan mathematical animations and build scenes with **Manim Community Edition** o
 
 ## Demo: The Mathematics behind Self-Attention 
 
-[![The Mathematics behind Self-Attention ](assets/demo/SelfAttention.gif)](assets/demo/SelfAttention.mp4)
+[![The Mathematics behind Self-Attention ](SelfAttention.gif)](SelfAttention.mp4)
+
+[Watch the 1 Minute-50-second animation (MP4)](SelfAttention.mp4)
+
+---
 ## Demo: From a circle to a sine wave
 
 [![A rotating point traces a sine wave over one full turn](assets/demo/SineWave.gif)](assets/demo/SineWave.mp4)
