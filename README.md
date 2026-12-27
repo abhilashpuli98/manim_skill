@@ -8,9 +8,9 @@
 ![GitHub forks](https://img.shields.io/github/forks/abhilashpuli98/manim_skill?style=flat-square)
 ![GitHub issues](https://img.shields.io/github/issues/abhilashpuli98/manim_skill?style=flat-square)
 
-> **Quick Start:** Install from GitHub once the repository is published:
+> **Quick Start:** Install from GitHub:
 > ```bash
-> npx skills add abhilashpuli98/manim_skills
+> npx skills add abhilashpuli98/manim_skill
 > ```
 
 Plan mathematical animations and build scenes with **Manim Community Edition** or **ManimGL** (3Blue1Brown's version). This repository includes agent skills, example scenes, templates and testing tools for both frameworks.
@@ -128,16 +128,16 @@ Install individual skills with [skills.sh](https://skills.sh/) from GitHub after
 
 ```bash
 # Plan a video before writing code
-npx skills add abhilashpuli98/manim-skills --skill manim-composer
+npx skills add abhilashpuli98/manim_skill --skill manim-composer
 
 # Install Manim Community Edition best practices
-npx skills add abhilashpuli98/manim-skills --skill manimce-best-practices
+npx skills add abhilashpuli98/manim_skill --skill manimce-best-practices
 
 # Install ManimGL best practices
-npx skills add abhilashpuli98/manim-skills --skill manimgl-best-practices
+npx skills add abhilashpuli98/manim_skill --skill manimgl-best-practices
 
 # Or install all three
-npx skills add abhilashpuli98/manim-skills --skill manim-composer manimce-best-practices manimgl-best-practices
+npx skills add abhilashpuli98/manim_skill --skill manim-composer manimce-best-practices manimgl-best-practices
 ```
 
 ### What are Skills?
@@ -415,5 +415,7 @@ The dedicated team and contributors who maintain **Manim Community Edition**, en
 **Website**: https://www.manim.community/
 **GitHub**: https://github.com/ManimCommunity/manim
 **Discord**: https://www.manim.community/discord/
+
+
 
 Thank you for making mathematical beauty programmable and accessible to all. <img src="assets/guide/graduation.svg" width="18" height="18" alt=""><img src="assets/guide/sparkles.svg" width="18" height="18" alt="">
