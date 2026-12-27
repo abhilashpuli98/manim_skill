@@ -416,12 +416,4 @@ The dedicated team and contributors who maintain **Manim Community Edition**, en
 **GitHub**: https://github.com/ManimCommunity/manim
 **Discord**: https://www.manim.community/discord/
 
----
-
-### Standing on the Shoulders of Giants
-
-Both frameworks represent countless hours of development, documentation, community support, and creative problem-solving. This repository simply aims to organize and share knowledge about these powerful tools. All credit for the underlying technology goes to Grant Sanderson and the Manim Community contributors.
-
 Thank you for making mathematical beauty programmable and accessible to all. <img src="assets/guide/graduation.svg" width="18" height="18" alt=""><img src="assets/guide/sparkles.svg" width="18" height="18" alt="">
-#   m a n i m _ s k i l l  
- 
