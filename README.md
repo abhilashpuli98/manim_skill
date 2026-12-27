@@ -4,9 +4,9 @@
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 [![ManimGL](https://img.shields.io/badge/ManimGL-CC_BY--NC--SA_4.0-orange?style=flat-square)](skills/manimgl-best-practices/LICENSE.txt)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=abhilashpuli98.manim_skill)
-![GitHub stars](https://img.shields.io/github/stars/abhilashpuli98/manim_skill?style=flat-square)
-![GitHub forks](https://img.shields.io/github/forks/abhilashpuli98/manim_skill?style=flat-square)
-![GitHub issues](https://img.shields.io/github/issues/abhilashpuli98/manim_skill?style=flat-square)
+![Stars](https://img.shields.io/github/stars/abhilashpuli98/manim_skill?style=flat-square&logo=github)
+![Forks](https://img.shields.io/github/forks/abhilashpuli98/manim_skill?style=flat-square&logo=github)
+![Issues](https://img.shields.io/github/issues/abhilashpuli98/manim_skill?style=flat-square&logo=github)
 
 > **Quick Start:** Install from GitHub:
 > ```bash
@@ -15,7 +15,7 @@
 
 Plan mathematical animations and build scenes with **Manim Community Edition** or **ManimGL** (3Blue1Brown's version). This repository includes agent skills, example scenes, templates and testing tools for both frameworks.
 
-**Maintainer:** [Abhilash Puli](https://github.com/abhilashpuli98) · [Portfolio](https://abhilashpuli98.github.io/) · [Setup guide](GUIDE.md)
+**Maintainer:** [Abhilash Puli](https://github.com/abhilashpuli98) - [Portfolio](https://abhilashpuli98.github.io/) - [Setup guide](GUIDE.md)
 
 ## Demo: The Mathematics behind Self-Attention 
 
