@@ -10,7 +10,7 @@
 
 > **Quick Start:** Install from GitHub once the repository is published:
 > ```bash
-> npx skills add abhilashpuli98/manim-skills
+> npx skills add abhilashpuli98/manim_skills
 > ```
 
 Plan mathematical animations and build scenes with **Manim Community Edition** or **ManimGL** (3Blue1Brown's version). This repository includes agent skills, example scenes, templates and testing tools for both frameworks.
