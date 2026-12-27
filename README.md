@@ -17,6 +17,9 @@ Plan mathematical animations and build scenes with **Manim Community Edition** o
 
 **Maintainer:** [Abhilash Puli](https://github.com/abhilashpuli98) · [Portfolio](https://abhilashpuli98.github.io/) · [Setup guide](GUIDE.md)
 
+## Demo: The Mathematics behind Self-Attention 
+
+[![The Mathematics behind Self-Attention ](assets/demo/SelfAttention.gif)](assets/demo/SelfAttention.mp4)
 ## Demo: From a circle to a sine wave
 
 [![A rotating point traces a sine wave over one full turn](assets/demo/SineWave.gif)](assets/demo/SineWave.mp4)
